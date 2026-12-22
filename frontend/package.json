@@ -10,7 +10,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "build:netlify": "npm install --legacy-peer-deps --force --omit=optional && vite build",
+    "build:netlify": "vite build",
     "build:check": "tsc --noEmit && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
